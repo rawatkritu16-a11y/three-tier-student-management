@@ -1,0 +1,30 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, Arial, sans-serif; color: #172033; background: #f3f6fb; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.page { width: min(100% - 32px, 980px); margin: 48px auto; }
+header { margin-bottom: 28px; }
+.eyebrow { color: #3159c9; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; }
+h1 { margin: 8px 0; font-size: clamp(32px, 5vw, 46px); }
+.subtitle { color: #64748b; margin: 0; }
+.panel { background: white; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; margin: 18px 0; box-shadow: 0 8px 24px #1e293b0a; }
+h2 { font-size: 19px; margin: 0 0 18px; }
+form { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: end; }
+label { display: grid; gap: 7px; color: #475569; font-size: 13px; font-weight: 650; }
+input, select { width: 100%; border: 1px solid #cbd5e1; border-radius: 8px; padding: 11px; font: inherit; color: #172033; background: white; }
+input:focus, select:focus { outline: 2px solid #a5b4fc; border-color: #6476d9; }
+.actions { display: flex; gap: 8px; }
+button { border: 0; border-radius: 8px; padding: 11px 16px; background: #3159c9; color: white; font-weight: 700; cursor: pointer; }
+button:hover { filter: brightness(.94); }
+.secondary { background: #e8edf6; color: #26344f; }
+.danger { background: #fee2e2; color: #991b1b; }
+.list-heading { display: flex; justify-content: space-between; align-items: center; }
+.count { color: #64748b; font-size: 13px; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; text-align: left; font-size: 14px; }
+th, td { padding: 13px 10px; border-bottom: 1px solid #edf0f5; }
+th { color: #64748b; font-size: 12px; text-transform: uppercase; letter-spacing: .5px; }
+.row-actions { white-space: nowrap; display: flex; gap: 7px; }
+button.small { padding: 7px 10px; font-size: 12px; }
+.message, .empty { color: #64748b; font-size: 14px; }
+footer { text-align: center; color: #94a3b8; font-size: 12px; padding: 20px; }
+@media (max-width: 720px) { form { grid-template-columns: 1fr; } .panel { padding: 18px; } .page { margin-top: 28px; } }
